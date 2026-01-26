@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Details | SolMusic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/rtl.css">
+
+<link rel="stylesheet" href="css/theme-mode.css"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <style>
+    /* --- SOLMUSIC THEME VARIABLES --- */
+    :root {
+      --bg-dark: #081021;
+      --bg-card: #111a3a;
+      --pink: #ff0057;
+      --text-main: #ffffff;
+      --text-muted: #a0a0a0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* --- HEADER --- */
+    .sol-header {
+      background: #05162d;
+      border-bottom: 2px solid var(--pink);
+    }
+    .navbar-brand span { color: var(--pink); }
+
+    /* --- HERO BANNER --- */
+    .hero-banner {
+      background: linear-gradient(rgba(8, 16, 33, 0.7), rgba(8, 16, 33, 0.7)), url('img/how-to-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      padding: 100px 0;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* --- ACCORDION (FAQs) --- */
+    .accordion-item {
+      background-color: var(--bg-card) !important;
+      border: 1px solid rgba(255, 255, 255, 0.05) !important;
+      margin-bottom: 10px;
+      border-radius: 10px !important;
+      overflow: hidden;
+    }
+
+    .accordion-button {
+      background-color: var(--bg-card) !important;
+      color: var(--text-main) !important;
+      box-shadow: none !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: var(--pink) !important;
+      border-bottom: 1px solid rgba(255, 0, 87, 0.2);
+    }
+
+    .accordion-button::after {
+      filter: invert(1); /* Makes the arrow white */
+    }
+
+    .accordion-body {
+      color: var(--text-muted);
+    }
+
+    /* --- PRICING TABLE --- */
+    .pricing-table {
+      background: var(--bg-card);
+      border: 1px solid var(--pink);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .pricing-table:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(255, 0, 87, 0.2);
+    }
+
+    .pricing-header {
+      background: linear-gradient(45deg, var(--pink), #b0003c);
+      color: #fff;
+      padding: 30px;
+    }
+
+    /* --- UTILITIES --- */
+    .sol-btn {
+      background-color: var(--pink);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 25px;
+      font-weight: 600;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .sol-btn:hover { background-color: #d40049; color: white; transform: scale(1.05); }
+
+    .pink-text { color: var(--pink); }
+    ul.check-list li { margin-bottom: 15px; }
+    ul.check-list li i { color: var(--pink); margin-right: 10px; }
+  </style>
+</head>
+<body>
+
+<!-- Header section -->
+	<header class="header-section clearfix">
+		<a href="index.html" class="site-logo">
+			<img src="img/logo.png" alt="">
+		</a>
+
+
+
+
+
+<!-- Left Sidebar Toggle Button 
+<div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+
+<!-- Sidebar Menu -->
+
+
+
+		<div class="header-right">
+			<a href="#" class="hr-btn">Help</a>
+			<span>|</span>
+			<div class="user-panel">
+
+    <div class="login-dropdown">
+        <a href="#" class="login">Login ▾</a>
+        <div class="login-box">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password">
+                </div>
+
+                <button type="submit" class="site-btn" style="width:100%;">Login</button>
+
+            <p class="signup-text">Don’t have an account? <a href="#signup" id="openSignup">Sign Up</a></p>
+
+
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- 🌍 Language / Direction Toggle -->
+<button id="rtlToggle" class="lang-toggle">🌍
+
+</button>
+
+
+
+		</div>
+	<ul class="main-menu">
+    <li><a href="index.html">Home</a>
+        <ul class="sub-menu">
+            <li><a href="index.html">Home Page 1 – General Services</a></li>
+            <li><a href="home2.html">Home Page 2 – Niche Specific</a></li>
+        </ul>
+    </li>
+
+    <li><a href="about.html">About Us</a>
+       
+    </li>
+
+    <li><a href="services.html">Services</a>
+        <ul class="sub-menu">
+            <li><a href="service-details.html">Service Details</a></li>
+        </ul>
+    </li>
+
+    <li><a href="blog.html">Blog</a>
+        <ul class="sub-menu">
+            <li><a href="blog.html">Blog Page</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+        </ul>
+    </li>
+
+    <li><a href="contact.html">Contact Us</a></li>
+
+
+
+
+
+</ul>
+
+
+
+</header> 
+
+  <section class="hero-banner">
+    <div class="container">
+      <h1 class="fw-bold display-4">Music <span class="pink-text">Production</span></h1>
+      <p class="lead">Professional mixing, mastering, and custom sound design.</p>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-4">Service <span class="pink-text">Overview</span></h2>
+        <p class="text-muted fs-5">
+          Our professional music production services are designed for musicians, producers, and content creators seeking a world-class sound. 
+          We use state-of-the-art analog and digital tools to bring your sonic vision to life.
+        </p>
+
+        <div class="row mt-5">
+          <div class="col-md-6">
+            <h4 class="mb-4">What’s Included</h4>
+            <ul class="list-unstyled check-list">
+              <li><i class="fa fa-check-circle"></i> Mixing and mastering</li>
+              <li><i class="fa fa-check-circle"></i> Vocal tuning (Auto-Tune/Melodyne)</li>
+              <li><i class="fa fa-check-circle"></i> Custom beat arrangement</li>
+              <li><i class="fa fa-check-circle"></i> Analog summing</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="mt-5 mb-4 fw-bold">Common Questions</h3>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#answer1">
+                How long does production take?
+              </button>
+            </h2>
+            <div id="answer1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Typical turnaround is 3–7 days, depending on project complexity and our current studio schedule.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#answer2">
+                Can I request revisions?
+              </button>
+            </h2>
+            <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes! We offer up to 3 rounds of free revisions to ensure the final result matches your expectations perfectly.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="pricing-table text-center">
+          <div class="pricing-header">
+            <h4 class="mb-0 fw-bold">Premium Plan</h4>
+          </div>
+          <div class="p-5">
+            <h2 class="display-4 fw-bold mb-2">$150</h2>
+            <p class="text-muted mb-4">per project</p>
+            <ul class="list-unstyled text-start mb-5">
+              <li class="mb-3"><i class="fa fa-check pink-text me-2"></i> 3 Revisions Included</li>
+              <li class="mb-3"><i class="fa fa-check pink-text me-2"></i> HQ Audio (WAV & MP3)</li>
+              <li class="mb-3"><i class="fa fa-check pink-text me-2"></i> Full Commercial Rights</li>
+              <li class="mb-3"><i class="fa fa-check pink-text me-2"></i> 24/7 Priority Support</li>
+            </ul>
+            <a href="contact.html" class="sol-btn w-100">Book Service Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+ <!-- Footer section -->
+	<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Get In Touch</h3>
+            <ul class="contact-info">
+                   <li><i class="fas fa-map-marker-alt"></i> 123 Harmony Street, Los Angeles,</li>
+                <li><i class="fas fa-envelope"></i>support@solmusic.com
+</li>
+                <li><i class="fas fa-phone-alt"></i> +012 345 67890</li>
+                <li><i class="fas fa-fax"></i> +012 345 67890</li>
+            </ul>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>Company</h3>
+            <ul class="link-list">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> About</a></li>
+                <li><a href="#"><i class="fas f
+a-chevron-right"></i> Careers</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Press</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Gift Cards</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Magazine</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul class="link-list">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Legal Notice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Terms and Conditions</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Sitemap</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Cookie policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <div class="selectors">
+                <select class="custom-select">
+                    <option>English</option>
+                    <option>Arabic</option>
+                </select>
+                <select class="custom-select">
+                    <option>$ USD</option>
+                    <option>€ EUR</option>
+                </select>
+            </div>
+            <h3 class="payment-title">Payments</h3>
+            <div class="payment-methods">
+                <i class="fab fa-cc-amex"></i>
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fab fa-cc-discover"></i>
+            </div>
+        </div>
+    </div>
+<div class="container text-center">
+    <p>© 2026 SolMusic All Rights Reserved.</p>
+  </div>
+</footer>
+	<!-- Footer section end -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.slicknav.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/mixitup.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/rtl-toggle.js"></script>fbutton
+</body>
+</html>
