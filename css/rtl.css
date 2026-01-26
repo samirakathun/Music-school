@@ -1,0 +1,29 @@
+/* RTL support */
+body[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+body[dir="rtl"] .main-menu,
+body[dir="rtl"] .sidebar,
+body[dir="rtl"] .footer-section {
+  direction: rtl;
+}
+
+body[dir="rtl"] .main-menu li {
+  float: right;
+}
+
+body[dir="rtl"] .header-section,
+body[dir="rtl"] .footer-section {
+  text-align: right;
+}
+
+/* Optional: reverse icon or padding alignment */
+body[dir="rtl"] .site-logo {
+  float: right;
+}
+
+body[dir="rtl"] .header-right {
+  float: left;
+}
